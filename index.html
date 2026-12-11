@@ -427,7 +427,7 @@
     .home-card h3, .comp-card h3, .card h3 { margin: 0 0 .5rem; color: #F5F3FF; font-size: 1.15rem; }
     .home-card p, .comp-card p, .card p { margin: .35rem 0; color: #e2e0f5; font-size: .92rem; line-height: 1.6; }
     .comp-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
-    .comp-img { width: 100%; height: 190px; object-fit: cover; background: #070B1D; border-bottom: 1px solid rgba(36, 59, 123, .5); }
+    .comp-img { display: block; width: 100%; height: 190px; object-fit: cover; background: #070B1D; border-bottom: 1px solid rgba(36, 59, 123, .5); }
     .comp-body { padding: 1.15rem 1.25rem; display: flex; flex-direction: column; gap: .45rem; }
     .comp-tag {
       display: inline-block;
@@ -1023,7 +1023,7 @@
 
       <div class="comp-grid">
         <div class="comp-card">
-          <div class="comp-img"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
+          <img class="comp-img" src="assets/images/basico-computador/hardware-geral.webp" alt="Visão geral dos componentes físicos de um computador" width="1024" height="768" loading="lazy" decoding="async">
           <div class="comp-body">
             <h4>Hardware</h4>
             <p>É a parte <strong>física e tangível</strong> do computador — tudo que você pode tocar: teclado, mouse, monitor, placa-mãe, processador, memória RAM, HD, SSD e placa de vídeo.</p>
@@ -1032,7 +1032,7 @@
         </div>
 
         <div class="comp-card">
-          <div class="comp-img"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg></div>
+          <img class="comp-img" src="assets/images/basico-computador/software.webp" alt="Monitor exibindo programas e aplicativos de computador" width="1024" height="768" loading="lazy" decoding="async">
           <div class="comp-body">
             <h4>Software</h4>
             <p>É a parte <strong>lógica e intangível</strong> — programas, aplicativos e sistemas operacionais que executam instruções: Windows, Word, navegadores (Chrome) e antivírus.</p>
@@ -1041,7 +1041,7 @@
         </div>
 
         <div class="comp-card">
-          <div class="comp-img"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+          <img class="comp-img" src="assets/images/basico-computador/cpu.webp" alt="Processador instalado na placa-mãe" width="1024" height="768" loading="lazy" decoding="async">
           <div class="comp-body">
             <h4>CPU (Processador)</h4>
             <p>O <strong>"cérebro"</strong> do computador. Realiza os cálculos matemáticos e processa as instruções dos programas. Marcas principais: Intel e AMD. Frequência medida em GHz.</p>
@@ -1050,7 +1050,7 @@
         </div>
 
         <div class="comp-card">
-          <div class="comp-img"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg></div>
+          <img class="comp-img" src="assets/images/basico-computador/memoria-ram.webp" alt="Módulos de memória RAM instalados na placa-mãe" width="1024" height="768" loading="lazy" decoding="async">
           <div class="comp-body">
             <h4>Memória RAM</h4>
             <p>Memória <strong>temporária e volátil</strong> usada durante o funcionamento do PC. Armazena dados dos programas ativos. Pouca RAM causa lentidão extrema e travamento.</p>
@@ -1059,7 +1059,7 @@
         </div>
 
         <div class="comp-card">
-          <div class="comp-img"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg></div>
+          <img class="comp-img" src="assets/images/basico-computador/hd.webp" alt="Disco rígido mecânico aberto" width="1024" height="768" loading="lazy" decoding="async">
           <div class="comp-body">
             <h4>HD (Disco Rígido Mecânico)</h4>
             <p>Armazenamento <strong>magnético e mecânico</strong> com pratos giratórios (~120 MB/s). É mais barato por gigabyte, mas frágil a impactos e lento para inicialização de sistemas.</p>
@@ -1068,7 +1068,7 @@
         </div>
 
         <div class="comp-card">
-          <div class="comp-img"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div>
+          <img class="comp-img" src="assets/images/basico-computador/ssd.webp" alt="Unidade SSD e seus chips de memória flash" width="1024" height="768" loading="lazy" decoding="async">
           <div class="comp-body">
             <h4>SSD (Solid State Drive)</h4>
             <p>Armazenamento em <strong>memória flash</strong> sem peças móveis (500 a 7.000 MB/s). Até 60× mais veloz que um HD tradicional, transformando o tempo de resposta do sistema.</p>
@@ -1077,7 +1077,7 @@
         </div>
 
         <div class="comp-card">
-          <div class="comp-img"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></div>
+          <img class="comp-img" src="assets/images/basico-computador/sistema-operacional.webp" alt="Área de trabalho do Windows com configurações e explorador de arquivos" width="1024" height="768" loading="lazy" decoding="async">
           <div class="comp-body">
             <h4>Sistema Operacional</h4>
             <p>Software fundamental que <strong>gerencia todo o hardware e outros softwares</strong>, oferecendo uma interface para o usuário. Exemplos: Windows 10/11, macOS, Linux, Android e iOS.</p>
@@ -1086,7 +1086,7 @@
         </div>
 
         <div class="comp-card">
-          <div class="comp-img"><svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5"/><path d="M9 8V2"/><path d="M15 8V2"/><path d="M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8Z"/></svg></div>
+          <img class="comp-img" src="assets/images/basico-computador/drivers.webp" alt="Gerenciador de Dispositivos do Windows" width="1024" height="768" loading="lazy" decoding="async">
           <div class="comp-body">
             <h4>Drivers de Dispositivo</h4>
             <p>Softwares tradutores que permitem ao sistema operacional <strong>comunicar-se corretamente com cada componente</strong> de hardware (placa de rede, vídeo, som). Sem driver, o recurso não funciona.</p>
